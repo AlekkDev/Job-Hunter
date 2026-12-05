@@ -1,0 +1,951 @@
+{
+  "_readme": "JobHunter seed configuration. Active entries were checked against their live public feeds on 2026-12-02. Disabled entries are deliberately NOT guessed: they are custom career portals or ATS platforms without a confirmed public feed. Set enabled to false to comment a company out; fill in token only after verifying the public endpoint. See README.md for the one-object recipe.",
+  "settings": {
+    "request_timeout_seconds": 20,
+    "request_interval_seconds": 1.0,
+    "max_age_days": null,
+    "max_experience_years": 4,
+    "soft_experience_years": 2,
+    "title_keywords": [
+      "data",
+      "analytics",
+      "analyst",
+      "bi",
+      "ml",
+      "machine learning",
+      "ai",
+      "python",
+      "engineer",
+      "engineering",
+      "developer",
+      "software",
+      "backend",
+      "frontend",
+      "fullstack",
+      "full stack",
+      "devops",
+      "sre",
+      "cloud",
+      "qa",
+      "quality assurance",
+      "tester",
+      "testing",
+      "it",
+      "support",
+      "helpdesk",
+      "system",
+      "sysadmin",
+      "security",
+      "cybersecurity",
+      "network",
+      "infrastructure",
+      "platform",
+      "automation",
+      "mobile",
+      "ios",
+      "android",
+      "web",
+      "database",
+      "sql",
+      "java",
+      "javascript",
+      "typescript",
+      "react",
+      "angular",
+      "vue",
+      "node",
+      "golang",
+      "rust",
+      "c#",
+      ".net",
+      "c++",
+      "php",
+      "kubernetes",
+      "docker",
+      "linux",
+      "sap",
+      "erp",
+      "crm",
+      "salesforce",
+      "scrum",
+      "scientist",
+      "research",
+      "graduate",
+      "trainee",
+      "junior",
+      "intern",
+      "internship",
+      "working student",
+      "werkstudent",
+      "praktikum",
+      "technical"
+    ],
+    "exclude_title_keywords": [
+      "senior",
+      "sr",
+      "staff",
+      "principal",
+      "lead",
+      "leader",
+      "teamlead",
+      "techlead",
+      "head",
+      "director",
+      "vp",
+      "vice president",
+      "chief",
+      "ceo",
+      "cto",
+      "cio",
+      "cfo",
+      "coo",
+      "ciso",
+      "cpo",
+      "president",
+      "executive",
+      "manager",
+      "partner",
+      "distinguished",
+      "fellow",
+      "architect"
+    ]
+  },
+  "companies": [
+    {
+      "name": "Bitpanda",
+      "ats": "greenhouse",
+      "token": "bitpanda",
+      "careers_url": "https://boards.eu.greenhouse.io/bitpanda",
+      "enabled": true
+    },
+    {
+      "name": "GoStudent",
+      "ats": "greenhouse",
+      "token": "gostudent",
+      "careers_url": "https://job-boards.greenhouse.io/gostudent",
+      "enabled": true
+    },
+    {
+      "name": "Sportradar",
+      "ats": "smartrecruiters",
+      "token": "Sportradar",
+      "careers_url": "https://jobs.smartrecruiters.com/Sportradar",
+      "enabled": true
+    },
+    {
+      "name": "Refurbed",
+      "ats": "greenhouse",
+      "token": "refurbed",
+      "careers_url": "https://boards.eu.greenhouse.io/refurbed",
+      "enabled": true
+    },
+    {
+      "name": "Frequentis",
+      "ats": "smartrecruiters",
+      "token": "Frequentis",
+      "careers_url": "https://jobs.smartrecruiters.com/Frequentis",
+      "enabled": true
+    },
+    {
+      "name": "Nagarro",
+      "ats": "smartrecruiters",
+      "token": "Nagarro1",
+      "careers_url": "https://jobs.smartrecruiters.com/Nagarro1",
+      "params": {
+        "country": "at"
+      },
+      "enabled": true
+    },
+    {
+      "name": "Prewave",
+      "ats": "personio",
+      "token": "prewave",
+      "base_url": "https://prewave.jobs.personio.com",
+      "careers_url": "https://prewave.jobs.personio.com/",
+      "enabled": true
+    },
+    {
+      "name": "PlanRadar",
+      "ats": "greenhouse",
+      "token": "planradar",
+      "careers_url": "https://boards.greenhouse.io/planradar",
+      "enabled": true
+    },
+    {
+      "name": "Anyline",
+      "ats": "personio",
+      "token": "anyline-gmbh",
+      "base_url": "https://anyline-gmbh.jobs.personio.de",
+      "careers_url": "https://anyline-gmbh.jobs.personio.de/",
+      "enabled": true
+    },
+    {
+      "name": "Sentry",
+      "ats": "ashby",
+      "token": "sentry",
+      "careers_url": "https://jobs.ashbyhq.com/sentry",
+      "enabled": true
+    },
+    {
+      "name": "Ketryx",
+      "ats": "greenhouse",
+      "token": "ketryx",
+      "careers_url": "https://boards.greenhouse.io/ketryx",
+      "enabled": true
+    },
+    {
+      "name": "Bitmovin",
+      "ats": "greenhouse",
+      "token": "bitmovin",
+      "careers_url": "https://boards.greenhouse.io/bitmovin",
+      "enabled": true
+    },
+    {
+      "name": "SQUER",
+      "ats": "personio",
+      "token": "squer",
+      "base_url": "https://squer.jobs.personio.de",
+      "careers_url": "https://squer.jobs.personio.de/",
+      "enabled": true
+    },
+    {
+      "name": "ready2order",
+      "ats": "personio",
+      "token": "ready2order",
+      "base_url": "https://ready2order.jobs.personio.de",
+      "careers_url": "https://ready2order.jobs.personio.de/",
+      "enabled": true
+    },
+    {
+      "name": "willhaben",
+      "ats": "personio",
+      "token": "willhaben",
+      "base_url": "https://willhaben.jobs.personio.de",
+      "careers_url": "https://willhaben.jobs.personio.de/",
+      "enabled": true
+    },
+    {
+      "name": "hokify",
+      "ats": "personio",
+      "token": "hokify",
+      "base_url": "https://hokify.jobs.personio.de",
+      "careers_url": "https://hokify.jobs.personio.de/",
+      "enabled": true
+    },
+    {
+      "name": "Adverity",
+      "ats": "workable",
+      "token": "adverity",
+      "careers_url": "https://apply.workable.com/adverity/",
+      "enabled": true
+    },
+    {
+      "name": "Wolt",
+      "ats": "greenhouse",
+      "token": "wolt",
+      "careers_url": "https://boards.greenhouse.io/wolt",
+      "enabled": true
+    },
+    {
+      "name": "Nyra Health",
+      "ats": "recruitee",
+      "token": "nyrahealth",
+      "careers_url": "https://nyrahealth.recruitee.com/",
+      "enabled": true
+    },
+    {
+      "name": "Fonio.ai",
+      "ats": "ashby",
+      "token": "fonio",
+      "careers_url": "https://www.fonio.ai/en/careers/",
+      "enabled": true
+    },
+    {
+      "name": "XUND",
+      "ats": "greenhouse",
+      "token": "xund",
+      "careers_url": "https://xund.ai/career",
+      "enabled": true
+    },
+    {
+      "name": "DataGuard",
+      "ats": "ashby",
+      "token": "dataguard",
+      "careers_url": "https://www.dataguard.com/careers/",
+      "enabled": true
+    },
+    {
+      "name": "Storyblok",
+      "ats": "greenhouse",
+      "token": "storyblok",
+      "careers_url": "https://www.storyblok.com/jobs",
+      "enabled": true
+    },
+    {
+      "name": "Fiskaly",
+      "ats": "greenhouse",
+      "token": "fiskaly",
+      "careers_url": "https://boards.greenhouse.io/fiskaly",
+      "enabled": true
+    },
+    {
+      "name": "N26",
+      "ats": "greenhouse",
+      "token": "n26",
+      "careers_url": "https://n26.com/en-eu/careers",
+      "enabled": true
+    },
+    {
+      "name": "Speechify",
+      "ats": "greenhouse",
+      "token": "speechify",
+      "careers_url": "https://speechify.com/careers/",
+      "enabled": true
+    },
+    {
+      "name": "Bosch Austria",
+      "ats": "smartrecruiters",
+      "token": "BoschGroup",
+      "careers_url": "https://jobs.smartrecruiters.com/BoschGroup",
+      "params": {
+        "country": "at"
+      },
+      "enabled": true
+    },
+    {
+      "name": "Devoteam Austria",
+      "ats": "smartrecruiters",
+      "token": "Devoteam",
+      "careers_url": "https://jobs.smartrecruiters.com/Devoteam",
+      "params": {
+        "country": "at"
+      },
+      "enabled": true
+    },
+    {
+      "name": "Eurofins Austria",
+      "ats": "smartrecruiters",
+      "token": "Eurofins",
+      "careers_url": "https://jobs.smartrecruiters.com/Eurofins",
+      "params": {
+        "country": "at"
+      },
+      "enabled": true
+    },
+    {
+      "name": "Red Bull",
+      "ats": "smartrecruiters",
+      "token": "RedBull",
+      "careers_url": "https://jobs.smartrecruiters.com/RedBull",
+      "params": {
+        "country": "at"
+      },
+      "enabled": true
+    },
+    {
+      "name": "Dedalus",
+      "ats": "workday",
+      "token": "dedalus/External",
+      "base_url": "https://dedalus.wd3.myworkdayjobs.com",
+      "careers_url": "https://dedalus.wd3.myworkdayjobs.com/External",
+      "params": {
+        "searchText": "Vienna"
+      },
+      "enabled": true
+    },
+    {
+      "name": "Salesforce",
+      "ats": "workday",
+      "token": "salesforce/External_Career_Site",
+      "base_url": "https://salesforce.wd12.myworkdayjobs.com",
+      "careers_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site",
+      "params": {
+        "searchText": "Vienna"
+      },
+      "enabled": true
+    },
+    {
+      "name": "Baxter",
+      "ats": "workday",
+      "token": "baxter/Baxter",
+      "base_url": "https://baxter.wd1.myworkdayjobs.com",
+      "careers_url": "https://baxter.wd1.myworkdayjobs.com/Baxter",
+      "params": {
+        "searchText": "Vienna"
+      },
+      "enabled": true
+    },
+    {
+      "name": "Red Hat",
+      "ats": "workday",
+      "token": "redhat/jobs",
+      "base_url": "https://redhat.wd5.myworkdayjobs.com",
+      "careers_url": "https://redhat.wd5.myworkdayjobs.com/jobs",
+      "params": {
+        "searchText": "Vienna"
+      },
+      "enabled": true
+    },
+    {
+      "name": "GitLab",
+      "ats": "greenhouse",
+      "token": "gitlab",
+      "careers_url": "https://boards.greenhouse.io/gitlab",
+      "enabled": true
+    },
+    {
+      "name": "Canonical",
+      "ats": "greenhouse",
+      "token": "canonical",
+      "careers_url": "https://boards.greenhouse.io/canonical",
+      "enabled": true
+    },
+    {
+      "name": "Datadog",
+      "ats": "greenhouse",
+      "token": "datadog",
+      "careers_url": "https://boards.greenhouse.io/datadog",
+      "enabled": true
+    },
+    {
+      "name": "Elastic",
+      "ats": "greenhouse",
+      "token": "elastic",
+      "careers_url": "https://boards.greenhouse.io/elastic",
+      "enabled": true
+    },
+    {
+      "name": "Linear",
+      "ats": "ashby",
+      "token": "linear",
+      "careers_url": "https://jobs.ashbyhq.com/linear",
+      "enabled": true
+    },
+    {
+      "name": "PostHog",
+      "ats": "ashby",
+      "token": "posthog",
+      "careers_url": "https://jobs.ashbyhq.com/posthog",
+      "enabled": true
+    },
+    {
+      "name": "Supabase",
+      "ats": "ashby",
+      "token": "supabase",
+      "careers_url": "https://jobs.ashbyhq.com/supabase",
+      "enabled": true
+    },
+    {
+      "name": "Synthesia",
+      "ats": "ashby",
+      "token": "synthesia",
+      "careers_url": "https://jobs.ashbyhq.com/synthesia",
+      "enabled": true
+    },
+    {
+      "name": "Cohere",
+      "ats": "ashby",
+      "token": "cohere",
+      "careers_url": "https://jobs.ashbyhq.com/cohere",
+      "enabled": true
+    },
+    {
+      "name": "Resend",
+      "ats": "ashby",
+      "token": "resend",
+      "careers_url": "https://jobs.ashbyhq.com/resend",
+      "enabled": true
+    },
+    {
+      "name": "Arbeitnow",
+      "ats": "arbeitnow",
+      "token": "arbeitnow",
+      "careers_url": "https://www.arbeitnow.com/",
+      "enabled": true
+    },
+    {
+      "name": "Remotive",
+      "ats": "remotive",
+      "token": "remotive",
+      "careers_url": "https://remotive.com/",
+      "params": {
+        "limit": "100"
+      },
+      "enabled": true
+    },
+    {
+      "name": "Jobicy Europe",
+      "ats": "jobicy",
+      "token": "jobicy-europe",
+      "careers_url": "https://jobicy.com/",
+      "params": {
+        "count": "50",
+        "geo": "europe"
+      },
+      "enabled": true
+    },
+    {
+      "name": "Adzuna Vienna IT",
+      "ats": "adzuna",
+      "token": "at",
+      "careers_url": "https://www.adzuna.at/",
+      "params": {
+        "where": "Vienna",
+        "category": "it-jobs",
+        "results_per_page": "50",
+        "sort_by": "date"
+      },
+      "enabled": true
+    },
+    {
+      "name": "RemoteOK",
+      "ats": "remoteok",
+      "token": "remoteok",
+      "careers_url": "https://remoteok.com/",
+      "enabled": true
+    },
+    {
+      "name": "WeWorkRemotely",
+      "ats": "weworkremotely",
+      "token": "weworkremotely",
+      "careers_url": "https://weworkremotely.com/",
+      "enabled": true
+    },
+    {
+      "name": "Himalayas",
+      "ats": "himalayas",
+      "token": "himalayas",
+      "careers_url": "https://himalayas.app/",
+      "params": {
+        "limit": "20"
+      },
+      "enabled": true
+    },
+    {
+      "name": "Working Nomads",
+      "ats": "workingnomads",
+      "token": "workingnomads",
+      "careers_url": "https://www.workingnomads.com/",
+      "enabled": true
+    },
+    {
+      "name": "Landing.jobs",
+      "ats": "landingjobs",
+      "token": "landingjobs",
+      "careers_url": "https://landing.jobs/",
+      "params": {
+        "limit": "50"
+      },
+      "enabled": true
+    },
+    {
+      "name": "Dynatrace",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.dynatrace.com/careers/jobs/",
+      "enabled": false,
+      "todo": "TODO verify: Dynatrace careers runs through a custom/SuccessFactors portal, not a supported public feed."
+    },
+    {
+      "name": "Greentube",
+      "ats": "rexx",
+      "token": "",
+      "careers_url": "https://careers.greentube.com/",
+      "enabled": false,
+      "todo": "TODO verify: careers.greentube.com is a Rexx Systems portal, which is not supported by jobs.py."
+    },
+    {
+      "name": "TourRadar",
+      "ats": "talentlyft",
+      "token": "",
+      "careers_url": "https://tourradar.talentlyft.com/",
+      "enabled": false,
+      "todo": "TODO verify: TourRadar uses Talentlyft, which is not supported by jobs.py."
+    },
+    {
+      "name": "Siemens",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://jobs.siemens.com/",
+      "enabled": false,
+      "todo": "TODO verify: global Siemens careers portal (custom/Workday); no supported public feed confirmed."
+    },
+    {
+      "name": "A1",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://jobs.a1.com/",
+      "enabled": false,
+      "todo": "TODO verify: A1 careers portal is custom; no supported public feed confirmed."
+    },
+    {
+      "name": "Magenta",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.magenta.at/karriere",
+      "enabled": false,
+      "todo": "TODO verify: Magenta Telekom careers portal is custom; no supported public feed confirmed."
+    },
+    {
+      "name": "Kapsch",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.kapsch.net/en/career",
+      "enabled": false,
+      "todo": "TODO verify: Kapsch job postings are hosted on kapsch.net with a custom application flow."
+    },
+    {
+      "name": "Boehringer Ingelheim",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://jobs.boehringer-ingelheim.com/",
+      "enabled": false,
+      "todo": "TODO verify: Boehringer careers portal is global/custom; no supported public feed confirmed."
+    },
+    {
+      "name": "OMV",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.omv.com/en/careers",
+      "enabled": false,
+      "todo": "TODO verify: OMV careers is a global corporate portal (reported SuccessFactors)."
+    },
+    {
+      "name": "Verbund",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.verbund.com/en-at/career",
+      "enabled": false,
+      "todo": "TODO verify: Verbund careers is a corporate portal (reported SuccessFactors)."
+    },
+    {
+      "name": "Wien Energie",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.wienerstadtwerke.at/karriere",
+      "enabled": false,
+      "todo": "TODO verify: Wien Energie / Wiener Stadtwerke careers is a corporate portal."
+    },
+    {
+      "name": "ÖBB",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://karriere.oebb.at/",
+      "enabled": false,
+      "todo": "TODO verify: ÖBB careers is a custom corporate portal."
+    },
+    {
+      "name": "UNIQA",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.uniqagroup.com/en/pages/career",
+      "enabled": false,
+      "todo": "TODO verify: UNIQA careers is a corporate portal (reported SuccessFactors)."
+    },
+    {
+      "name": "Raiffeisen Bank International",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.rbinternational.com/en/careers",
+      "enabled": false,
+      "todo": "TODO verify: RBI careers is a corporate portal (reported SuccessFactors)."
+    },
+    {
+      "name": "Erste Digital",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.erstegroup.com/en/careers",
+      "enabled": false,
+      "todo": "TODO verify: Erste Group / Erste Digital careers is a custom corporate portal."
+    },
+    {
+      "name": "Accenture Austria",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.accenture.com/at-en/careers",
+      "enabled": false,
+      "todo": "TODO verify: Accenture careers is a global custom portal."
+    },
+    {
+      "name": "Deloitte Austria",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www2.deloitte.com/at/en/careers.html",
+      "enabled": false,
+      "todo": "TODO verify: Deloitte Austria careers is a global custom portal."
+    },
+    {
+      "name": "PwC Austria",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.pwc.at/en/careers.html",
+      "enabled": false,
+      "todo": "TODO verify: PwC Austria careers is a global custom portal."
+    },
+    {
+      "name": "EY Austria",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.ey.com/en_at/careers",
+      "enabled": false,
+      "todo": "TODO verify: EY careers is a global custom portal."
+    },
+    {
+      "name": "KPMG Austria",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://kpmg.com/at/en/home/careers.html",
+      "enabled": false,
+      "todo": "TODO verify: KPMG Austria careers is a global custom portal."
+    },
+    {
+      "name": "Capgemini Austria",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.capgemini.com/at-en/careers/",
+      "enabled": false,
+      "todo": "TODO verify: Capgemini careers is a global custom portal."
+    },
+    {
+      "name": "EPAM",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.epam.com/careers",
+      "enabled": false,
+      "todo": "TODO verify: EPAM careers is a custom global portal."
+    },
+    {
+      "name": "AIT Austrian Institute of Technology",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://jobs.ait.ac.at/Jobs",
+      "enabled": false,
+      "todo": "TODO verify: AIT runs a custom job portal at jobs.ait.ac.at."
+    },
+    {
+      "name": "Complexity Science Hub",
+      "ats": "personio",
+      "token": "csh",
+      "base_url": "https://csh.jobs.personio.com",
+      "careers_url": "https://csh.jobs.personio.com/",
+      "enabled": false,
+      "todo": "TODO verify: Personio XML is currently disabled (HTTP 404) for this tenant; the public career site still lists jobs."
+    },
+    {
+      "name": "ISTA",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://ist.ac.at/en/jobs/open-positions/",
+      "enabled": false,
+      "todo": "TODO verify: ISTA runs a custom academic job portal."
+    },
+    {
+      "name": "CeMM",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://cemm.at/careers",
+      "enabled": false,
+      "todo": "TODO verify: CeMM runs a custom academic job portal."
+    },
+    {
+      "name": "IIASA",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://iiasa.ac.at/careers",
+      "enabled": false,
+      "todo": "TODO verify: IIASA runs a custom academic job portal."
+    },
+    {
+      "name": "UNIDO",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.unido.org/employment",
+      "enabled": false,
+      "todo": "TODO verify: UNIDO runs a custom international-organisation recruitment portal."
+    },
+    {
+      "name": "IAEA",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.iaea.org/about/employment",
+      "enabled": false,
+      "todo": "TODO verify: IAEA runs a custom international-organisation recruitment portal."
+    },
+    {
+      "name": "UNOV / UNODC (UN Careers Vienna)",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://careers.un.org/",
+      "enabled": false,
+      "todo": "UN Secretariat in Vienna (UNOV, UNODC, UNOOSA); filter location=Vienna for software/data/IT roles."
+    },
+    {
+      "name": "CTBTO",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.ctbto.org/about-us/employment",
+      "enabled": false,
+      "todo": "Comprehensive Nuclear-Test-Ban Treaty Organization (VIC, Vienna); hires software devs, data analysts, and network engineers."
+    },
+    {
+      "name": "OSCE",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://vacancies.osce.org/",
+      "enabled": false,
+      "todo": "Organization for Security and Co-operation in Europe (Vienna HQ); hires IT security, network, and platform specialists."
+    },
+    {
+      "name": "OPEC",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.opec.org/opec_web/en/about_us/32.htm",
+      "enabled": false,
+      "todo": "OPEC Secretariat (Vienna HQ); hires IT infrastructure, data, and systems staff."
+    },
+    {
+      "name": "OPEC Fund (OFID)",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://opecfund.org/about-us/careers",
+      "enabled": false,
+      "todo": "OPEC Fund for International Development (Vienna HQ); hires IT, ERP, and data specialists."
+    },
+    {
+      "name": "ICMPD",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://careers.icmpd.org/",
+      "enabled": false,
+      "todo": "International Centre for Migration Policy Development (Vienna HQ); hires IT, data, and digital systems roles."
+    },
+    {
+      "name": "EU FRA",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://fra.europa.eu/en/about-fra/recruitment/vacancies",
+      "enabled": false,
+      "todo": "EU Agency for Fundamental Rights (Vienna HQ); hires IT, web, and data/research support."
+    },
+    {
+      "name": "Energy Community",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.energy-community.org/aboutus/jobs.html",
+      "enabled": false,
+      "todo": "Energy Community Secretariat (Vienna HQ); hires IT/data staff and interns."
+    },
+    {
+      "name": "IACA",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.iaca.int/get-involved/vacancies-tenders.html",
+      "enabled": false,
+      "todo": "International Anti-Corruption Academy (Laxenburg, just south of Vienna); hires IT/admin staff and interns."
+    },
+    {
+      "name": "ICPDR",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.icpdr.org/",
+      "enabled": false,
+      "todo": "Danube River Protection Commission (VIC, Vienna); posts technical/GIS/data and secretariat openings."
+    },
+    {
+      "name": "SEforALL",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.seforall.org/get-involved/jobs-procurements",
+      "enabled": false,
+      "todo": "Sustainable Energy for All (Vienna, hosted by UNOPS); hires data/analytics and tech roles."
+    },
+    {
+      "name": "TU Wien",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.tuwien.at/en/careers",
+      "enabled": false,
+      "todo": "TODO verify: TU Wien runs a custom university job portal."
+    },
+    {
+      "name": "Byrd",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.getbyrd.com/en/jobs",
+      "enabled": false,
+      "todo": "Vienna logistics-tech scale-up; check careers page directly (no supported public ATS feed confirmed)."
+    },
+    {
+      "name": "Tricentis",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.tricentis.com/company/careers",
+      "enabled": false,
+      "todo": "Vienna-born enterprise software testing scale-up; custom careers portal."
+    },
+    {
+      "name": "Waterdrop",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.waterdrop.com/pages/jobs",
+      "enabled": false,
+      "todo": "Vienna consumer-tech scale-up with internal data/tech team; custom careers portal."
+    },
+    {
+      "name": "JENTIS",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.jentis.com/",
+      "enabled": false,
+      "todo": "Vienna server-side data & privacy analytics startup; check careers page directly."
+    },
+    {
+      "name": "Remove.tech",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.remove.tech/",
+      "enabled": false,
+      "todo": "Vienna AI brand-protection SaaS startup; check careers page directly."
+    },
+    {
+      "name": "Contextflow",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://contextflow.com/",
+      "enabled": false,
+      "todo": "Vienna medical imaging AI startup; check careers page directly."
+    },
+    {
+      "name": "Mostly AI",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://mostly.ai/",
+      "enabled": false,
+      "todo": "Vienna-born synthetic data & privacy-preserving AI startup; check careers page directly."
+    },
+    {
+      "name": "Blockpit",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.blockpit.io/",
+      "enabled": false,
+      "todo": "Austrian crypto tax & analytics SaaS; check careers page directly."
+    },
+    {
+      "name": "Emarsys",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://emarsys.com/careers/",
+      "enabled": false,
+      "todo": "Marketing data/analytics platform with Vienna tech hub; custom careers portal."
+    },
+    {
+      "name": "Cloudflight",
+      "ats": "unknown",
+      "token": "",
+      "careers_url": "https://www.cloudflight.io/en/careers/",
+      "enabled": false,
+      "todo": "Vienna software & AI engineering consultancy; custom careers portal."
+    }
+  ]
+}

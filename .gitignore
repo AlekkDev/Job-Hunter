@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Runtime state
+jobs.sqlite3
+jobs.sqlite3-*
+events.sqlite3
+events.sqlite3-*
+digests/
+*.log
+
+# Local experiments / temporary smoke runs
+_smoke*
+_probe_ats.py
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/

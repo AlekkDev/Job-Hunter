@@ -1,0 +1,201 @@
+{
+  "_readme": "JobHunter configuration for Event Management, Conferences, Hospitality & Field Marketing jobs in Vienna and Austria (English-friendly). Run with: python jobs.py --config companies-events.json --db events.sqlite3 --output digests/events-digest.md",
+  "settings": {
+    "request_timeout_seconds": 20,
+    "request_interval_seconds": 1.0,
+    "max_age_days": null,
+    "max_experience_years": 4,
+    "soft_experience_years": 2,
+    "location_scope": "austria",
+    "title_keywords": [
+      "event",
+      "events",
+      "event management",
+      "event manager",
+      "event coordinator",
+      "event planner",
+      "event marketing",
+      "field marketing",
+      "conference",
+      "congress",
+      "summit",
+      "exhibition",
+      "trade show",
+      "messe",
+      "veranstaltung",
+      "veranstaltungs",
+      "hospitality",
+      "banquet",
+      "catering",
+      "venue",
+      "festival",
+      "ticketing",
+      "community",
+      "promotion",
+      "sponsoring",
+      "guest relations",
+      "front office",
+      "concierge",
+      "tourism",
+      "travel",
+      "pr",
+      "communications"
+    ],
+    "exclude_title_keywords": [
+      "senior",
+      "sr",
+      "director",
+      "vp",
+      "vice president",
+      "head",
+      "chief",
+      "ceo",
+      "coo",
+      "cmo",
+      "cfo",
+      "president",
+      "executive",
+      "partner",
+      "general manager"
+    ]
+  },
+  "companies": [
+    {
+      "name": "Adzuna Events Vienna",
+      "ats": "adzuna",
+      "token": "at.event-wien",
+      "careers_url": "https://www.adzuna.at/",
+      "params": {
+        "what": "event",
+        "where": "Vienna",
+        "results_per_page": "50",
+        "sort_by": "date"
+      },
+      "enabled": true
+    },
+    {
+      "name": "Adzuna Event Management Austria",
+      "ats": "adzuna",
+      "token": "at.event-mgmt",
+      "careers_url": "https://www.adzuna.at/",
+      "params": {
+        "what": "event management",
+        "results_per_page": "50",
+        "sort_by": "date"
+      },
+      "enabled": true
+    },
+    {
+      "name": "Adzuna Events Austria",
+      "ats": "adzuna",
+      "token": "at.event-at",
+      "careers_url": "https://www.adzuna.at/",
+      "params": {
+        "what": "event",
+        "results_per_page": "50",
+        "sort_by": "date"
+      },
+      "enabled": true
+    },
+    {
+      "name": "Adzuna Conference Vienna",
+      "ats": "adzuna",
+      "token": "at.conference-wien",
+      "careers_url": "https://www.adzuna.at/",
+      "params": {
+        "what": "conference",
+        "where": "Vienna",
+        "results_per_page": "50",
+        "sort_by": "date"
+      },
+      "enabled": true
+    },
+    {
+      "name": "Adzuna Hospitality Vienna",
+      "ats": "adzuna",
+      "token": "at.hospitality-wien",
+      "careers_url": "https://www.adzuna.at/",
+      "params": {
+        "what": "hospitality",
+        "where": "Vienna",
+        "results_per_page": "50",
+        "sort_by": "date"
+      },
+      "enabled": true
+    },
+    {
+      "name": "Red Bull",
+      "ats": "smartrecruiters",
+      "token": "RedBull",
+      "careers_url": "https://jobs.smartrecruiters.com/RedBull",
+      "params": {
+        "country": "at"
+      },
+      "enabled": true
+    },
+    {
+      "name": "Accor",
+      "ats": "smartrecruiters",
+      "token": "Accor",
+      "careers_url": "https://jobs.smartrecruiters.com/Accor",
+      "params": {
+        "country": "at"
+      },
+      "enabled": true
+    },
+    {
+      "name": "Bitpanda",
+      "ats": "greenhouse",
+      "token": "bitpanda",
+      "careers_url": "https://boards.eu.greenhouse.io/bitpanda",
+      "enabled": true
+    },
+    {
+      "name": "GoStudent",
+      "ats": "greenhouse",
+      "token": "gostudent",
+      "careers_url": "https://job-boards.greenhouse.io/gostudent",
+      "enabled": true
+    },
+    {
+      "name": "Sportradar",
+      "ats": "smartrecruiters",
+      "token": "Sportradar",
+      "careers_url": "https://jobs.smartrecruiters.com/Sportradar",
+      "enabled": true
+    },
+    {
+      "name": "SQUER",
+      "ats": "personio",
+      "token": "squer",
+      "base_url": "https://squer.jobs.personio.de",
+      "careers_url": "https://squer.jobs.personio.de/",
+      "enabled": true
+    },
+    {
+      "name": "Wolt",
+      "ats": "greenhouse",
+      "token": "wolt",
+      "careers_url": "https://boards.greenhouse.io/wolt",
+      "enabled": true
+    },
+    {
+      "name": "Arbeitnow",
+      "ats": "arbeitnow",
+      "token": "arbeitnow",
+      "careers_url": "https://www.arbeitnow.com/",
+      "enabled": true
+    },
+    {
+      "name": "Jobicy Europe",
+      "ats": "jobicy",
+      "token": "jobicy-europe",
+      "careers_url": "https://jobicy.com/",
+      "params": {
+        "count": "50",
+        "geo": "europe"
+      },
+      "enabled": true
+    }
+  ]
+}
