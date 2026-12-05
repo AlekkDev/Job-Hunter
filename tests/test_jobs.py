@@ -188,6 +188,21 @@ class ConfigTests(unittest.TestCase):
         self.assertGreaterEqual(len(config.enabled_companies), 10)
         self.assertIn("event", config.settings.title_keywords)
         self.assertEqual(config.settings.location_scope, "austria")
+        self.assertTrue(
+            jobs.title_excluded(
+                "IT Project Manager", config.settings.exclude_title_keywords
+            )
+        )
+        self.assertTrue(
+            jobs.title_excluded(
+                "Software Engineer", config.settings.exclude_title_keywords
+            )
+        )
+        self.assertFalse(
+            jobs.title_excluded(
+                "Event Manager", config.settings.exclude_title_keywords
+            )
+        )
 
     def test_events_jobs_entrypoint_injects_defaults(self) -> None:
         argv = events_jobs.build_argv(["--no-email", "-v"])

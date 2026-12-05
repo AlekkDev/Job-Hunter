@@ -83,7 +83,37 @@
       "president",
       "executive",
       "partner",
-      "general manager"
+      "general manager",
+      "it",
+      "software",
+      "developer",
+      "engineer",
+      "engineering",
+      "devops",
+      "sre",
+      "architect",
+      "data",
+      "analytics",
+      "analyst",
+      "python",
+      "java",
+      "sap",
+      "erp",
+      "cloud",
+      "security",
+      "cybersecurity",
+      "network",
+      "sysadmin",
+      "helpdesk",
+      "qa",
+      "tester",
+      "ai",
+      "ml",
+      "machine learning",
+      "backend",
+      "frontend",
+      "fullstack",
+      "full stack"
     ]
   },
   "companies": [
@@ -208,46 +238,6 @@
       "ats": "greenhouse",
       "token": "gostudent",
       "careers_url": "https://job-boards.greenhouse.io/gostudent",
-      "enabled": true
-    },
-    {
-      "name": "Sportradar",
-      "ats": "smartrecruiters",
-      "token": "Sportradar",
-      "careers_url": "https://jobs.smartrecruiters.com/Sportradar",
-      "enabled": true
-    },
-    {
-      "name": "SQUER",
-      "ats": "personio",
-      "token": "squer",
-      "base_url": "https://squer.jobs.personio.de",
-      "careers_url": "https://squer.jobs.personio.de/",
-      "enabled": true
-    },
-    {
-      "name": "Wolt",
-      "ats": "greenhouse",
-      "token": "wolt",
-      "careers_url": "https://boards.greenhouse.io/wolt",
-      "enabled": true
-    },
-    {
-      "name": "Arbeitnow",
-      "ats": "arbeitnow",
-      "token": "arbeitnow",
-      "careers_url": "https://www.arbeitnow.com/",
-      "enabled": true
-    },
-    {
-      "name": "Jobicy Europe",
-      "ats": "jobicy",
-      "token": "jobicy-europe",
-      "careers_url": "https://jobicy.com/",
-      "params": {
-        "count": "50",
-        "geo": "europe"
-      },
       "enabled": true
     }
   ]
