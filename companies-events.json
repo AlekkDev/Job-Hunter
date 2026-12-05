@@ -4,8 +4,8 @@
     "request_timeout_seconds": 20,
     "request_interval_seconds": 1.0,
     "max_age_days": null,
-    "max_experience_years": 4,
-    "soft_experience_years": 2,
+    "max_experience_years": 5,
+    "soft_experience_years": 3,
     "location_scope": "austria",
     "title_keywords": [
       "event",
@@ -33,13 +33,40 @@
       "community",
       "promotion",
       "sponsoring",
+      "sponsorship",
+      "partnerships",
       "guest relations",
+      "guest experience",
+      "customer experience",
       "front office",
+      "front desk",
+      "back office",
+      "reception",
       "concierge",
+      "host",
+      "hotel",
+      "f&b",
+      "food & beverage",
+      "gastronomy",
       "tourism",
       "travel",
       "pr",
-      "communications"
+      "communications",
+      "marketing",
+      "campaign",
+      "social media",
+      "brand",
+      "coordinator",
+      "office management",
+      "office manager",
+      "culture",
+      "cultural",
+      "museum",
+      "gallery",
+      "music",
+      "sports",
+      "media",
+      "production"
     ],
     "exclude_title_keywords": [
       "senior",
@@ -117,6 +144,32 @@
       "careers_url": "https://www.adzuna.at/",
       "params": {
         "what": "hospitality",
+        "where": "Vienna",
+        "results_per_page": "50",
+        "sort_by": "date"
+      },
+      "enabled": true
+    },
+    {
+      "name": "Adzuna Marketing & PR Vienna",
+      "ats": "adzuna",
+      "token": "at.marketing-wien",
+      "careers_url": "https://www.adzuna.at/",
+      "params": {
+        "what": "marketing",
+        "where": "Vienna",
+        "results_per_page": "50",
+        "sort_by": "date"
+      },
+      "enabled": true
+    },
+    {
+      "name": "Adzuna Hospitality Category Vienna",
+      "ats": "adzuna",
+      "token": "at.hospitality-cat-wien",
+      "careers_url": "https://www.adzuna.at/",
+      "params": {
+        "category": "hospitality-catering-jobs",
         "where": "Vienna",
         "results_per_page": "50",
         "sort_by": "date"
